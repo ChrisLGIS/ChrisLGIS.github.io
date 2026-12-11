@@ -9,6 +9,8 @@
 
 ![Map displaying wildfire activity across the United States](images/US_Wildfire_Activity.png)
 
+*Interactive dashboard, live as of December 2026: [View the U.S. Wildfire Dashboard](https://rccgis24.maps.arcgis.com/apps/dashboards/66d79e8c90854b6c9c9b1390997b3e1a)*
+
 ## The question
 
 How can GIS be used to monitor wildfire activity and improve situational awareness across the United States?
