@@ -1,13 +1,21 @@
-[Home](index.html) | [About](about.html) | [Resume](resume.html) | [COVID-19](covid.html) | [Kilauea](kilauea.html) | [Wildfire](wildfire.html) | [Pharmacy Access](pharmacy.html)
+<nav style="display:flex; flex-wrap:wrap; justify-content:center; gap:20px; padding:15px 0;">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="resume.html">Resume</a>
+<a href="covid.html">COVID-19</a>
+<a href="kilauea.html">Kilauea</a>
+<a href="wildfire.html">Wildfire</a>
+<a href="pharmacy.html">Pharmacy Access</a>
+</nav>
 
 ---
 
 # Monitoring Wildfire Activity Across the United States
 
 **Tools:** ArcGIS Online, ArcGIS Dashboards  
-**Completed:** December 2026
+**Completed:** November 2026
 
-![Map displaying wildfire activity across the United States](images/US_Wildfire_Activity.png)
+![Map displaying wildfire activity across the United States](images/US_Wildfire_Activity.PNG)
 
 *Interactive dashboard, live as of December 2026: [View the U.S. Wildfire Dashboard](https://rccgis24.maps.arcgis.com/apps/dashboards/66d79e8c90854b6c9c9b1390997b3e1a)*
 
@@ -34,6 +42,10 @@ The accuracy of the dashboard depends on how frequently wildfire incident inform
 ## What I would do differently
 
 I would incorporate weather conditions, wind direction, evacuation zones, and available firefighting resources. Having this additional information in one dashboard could make it more useful for incident management, emergency planning, and resource allocation.
+
+## Data Sources
+
+- [ArcGIS Online](https://www.arcgis.com/)
 
 ---
 
