@@ -10,44 +10,62 @@
 
 ---
 
-# Monitoring Wildfire Activity Across the United States
+## Welcome to My GIS Portfolio
 
-**Tools:** ArcGIS Online, ArcGIS Dashboards  
-**Completed:** November 2026
+**Supervising EMS Coordinator • Public Safety Professional • Emergency Management Student**
 
-![Map displaying wildfire activity across the United States](images/US_Wildfire_Activity.PNG)
+I am studying Geographic Information Systems at Riverside City College while working for the Riverside County Fire Department. My interests include applying GIS to emergency response, disaster preparedness, and resource allocation.
 
-*Interactive dashboard, live as of December 2026: [View the U.S. Wildfire Dashboard](https://rccgis24.maps.arcgis.com/apps/dashboards/66d79e8c90854b6c9c9b1390997b3e1a)*
+## Featured GIS Projects
 
-## The question
+<div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr)); gap:24px;">
 
-How can GIS be used to monitor wildfire activity and improve situational awareness across the United States?
+<div style="border:1px solid #ddd; border-radius:10px; padding:18px; background:#f8fafb;">
+<a href="covid.html">
+<img src="images/NYC_COVID_Case_Rates.png" alt="COVID-19 Map" style="width:100%; height:260px; object-fit:contain;">
+<h3>COVID-19 Case Rates</h3>
+</a>
+<p>Analyzing geographic patterns of COVID-19 across New York City.</p>
+<a href="covid.html">View Project →</a>
+</div>
 
-## Data
+<div style="border:1px solid #ddd; border-radius:10px; padding:18px; background:#f8fafb;">
+<a href="kilauea.html">
+<img src="images/Kilauea_Eruption_2018.png" alt="Kilauea Eruption" style="width:100%; height:260px; object-fit:contain;">
+<h3>2018 Kilauea Eruption</h3>
+</a>
+<p>Using satellite imagery to identify landscape changes caused by volcanic activity.</p>
+<a href="kilauea.html">View Project →</a>
+</div>
 
-This project uses wildfire incident data available through ArcGIS Online. The data includes geographic locations, fire size, and containment information.
+<div style="border:1px solid #ddd; border-radius:10px; padding:18px; background:#f8fafb;">
+<a href="wildfire.html">
+<img src="images/US_Wildfire_Activity.PNG" alt="United States Wildfires" style="width:100%; height:260px; object-fit:contain;">
+<h3>U.S. Wildfire Dashboard</h3>
+</a>
+<p>Monitoring wildfire activity and supporting emergency response situational awareness.</p>
+<a href="wildfire.html">View Project →</a>
+</div>
 
-## Method
+<div style="border:1px solid #ddd; border-radius:10px; padding:18px; background:#f8fafb;">
+<a href="pharmacy.html">
+<img src="images/Vermont_Pharmacy_Access.png" alt="Vermont Pharmacy Access" style="width:100%; height:260px; object-fit:contain;">
+<h3>Vermont Pharmacy Access</h3>
+</a>
+<p>Evaluating the impact of flooding and road closures on healthcare accessibility.</p>
+<a href="pharmacy.html">View Project →</a>
+</div>
 
-I created a web map in ArcGIS Online to display wildfire incidents across the United States. I then used ArcGIS Dashboards to combine the map with additional information about wildfire activity, acreage, and containment. The dashboard allows users to view geographic patterns and incident information in one location.
-
-## A design choice I made and why
-
-I combined the map with statistical information so users could quickly understand the overall wildfire situation without having to review each incident individually. Working in the fire service, I understand the importance of having information that is easy to read and quickly accessible.
-
-## A limitation of this map
-
-The accuracy of the dashboard depends on how frequently wildfire incident information is updated. Conditions can change rapidly, and the information displayed may not always reflect current conditions on the ground.
-
-## What I would do differently
-
-I would incorporate weather conditions, wind direction, evacuation zones, and available firefighting resources. Having this additional information in one dashboard could make it more useful for incident management, emergency planning, and resource allocation.
-
-## Data Sources
-
-- [ArcGIS Online](https://www.arcgis.com/)
-- [National Interagency Fire Center](https://www.nifc.gov/)
+</div>
 
 ---
 
-[Back to all projects](index.html)
+## Professional Background
+
+My goal is to combine my experience in emergency services with GIS technology to improve public safety, emergency management, and disaster preparedness.
+
+[Learn More About Me](about.html) • [View My Resume](resume.html)
+
+---
+
+*GEG-8 Introduction to GIS — Riverside City College — Fall 2026*
